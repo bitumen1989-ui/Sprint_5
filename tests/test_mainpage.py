@@ -5,9 +5,6 @@ from locators import AuthorizationPage, MainPage, PersonalAccountPage
 from data import Data
 
 
-# Базовый URL (для проверок)
-BASE_URL = 'https://stellarburgers.education-services.ru'
-
 
 class TestPersonalAccount:
 
@@ -61,7 +58,7 @@ class TestPersonalAccount:
         WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(MainPage.BUTTON_ORDER)
         )
-        assert driver.current_url.rstrip('/') == BASE_URL.rstrip('/')
+        assert driver.current_url.rstrip('/') == Data.BASE_URL.rstrip('/')
 
     #Проверка перехода в конструктор по клику на логотип Stellar Burgers из ЛК
     def test_transition_to_constructor_by_logo_from_account(self, driver_main_page):
@@ -89,4 +86,4 @@ class TestPersonalAccount:
         WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(MainPage.BUTTON_ORDER)
         )
-        assert driver.current_url.rstrip('/') == BASE_URL.rstrip('/')
+        assert driver.current_url.rstrip('/') == Data.BASE_URL.rstrip('/')

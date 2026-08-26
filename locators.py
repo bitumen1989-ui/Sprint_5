@@ -100,4 +100,6 @@ class Construction:
     TOPPINGS_SECTION_SELECTED = (By.XPATH, '//div[contains(@class, "current")]//span[text()="Начинки"]')
 
 
+
+
     

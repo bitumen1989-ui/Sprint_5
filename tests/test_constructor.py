@@ -17,9 +17,7 @@ class TestConstructorPage:
         bun_element = WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(Construction.BUNS_SECTION_SELECTED)
         )
-        assert bun_element.text == 'Булки'
-        assert bun_element.is_displayed()
-        
+
         parent = bun_element.find_element(By.XPATH, '..')
         assert "current" in parent.get_attribute("class")
 
@@ -32,9 +30,7 @@ class TestConstructorPage:
         sauces_element = WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(Construction.SAUCES_SECTION_SELECTED)
         )
-        assert sauces_element.text == 'Соусы'
-        assert sauces_element.is_displayed()
-        
+
         parent = sauces_element.find_element(By.XPATH, '..')
         assert "current" in parent.get_attribute("class")
 
@@ -47,8 +43,6 @@ class TestConstructorPage:
         topping_element = WebDriverWait(driver, 10).until(
             EC.visibility_of_element_located(Construction.TOPPINGS_SECTION_SELECTED)
         )
-        assert topping_element.text == 'Начинки'
-        assert topping_element.is_displayed()
-        
+
         parent = topping_element.find_element(By.XPATH, '..')
         assert "current" in parent.get_attribute("class")
